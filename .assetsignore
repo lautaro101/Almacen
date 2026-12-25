@@ -1,0 +1,10 @@
+worker.js
+auth.js
+sync.js
+push.js
+wrangler.jsonc
+schema.sql
+README.md
+.assetsignore
+.wrangler
+.git
