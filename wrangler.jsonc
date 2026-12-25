@@ -4,5 +4,5 @@
   "triggers": { "crons": ["*/5 * * * *"] },
   "compatibility_date": "2026-11-01",
   "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
-  "d1_databases": [ { "binding": "DB", "database_name": "almacen", "database_id": "e0cc0f87-db84-4869-91b7-c143fe41cddf" } ]
+  "d1_databases": [ { "binding": "DB", "database_name": "almacen", "database_id": "565a13f9-c9e0-4c50-a724-3754848aa374" } ]
 }
